@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1156" viewBox="0 0 1600 1156">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/></marker></defs>
+<rect width="1600" height="1156" rx="12" fill="#0d1117"/>
+<rect x="20" y="20" width="1560" height="270" rx="10" fill="#161b22"/>
+<text x="40" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#e6edf3" font-weight="600" text-anchor="start">A · Build the database, once per shop</text>
+<rect x="1190" y="38" width="18" height="18" rx="3" fill="none" stroke="#9ecbff" stroke-width="2"/>
+<text x="1216" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e" font-weight="normal" text-anchor="start">calls an LLM</text>
+<rect x="1340" y="38" width="18" height="18" rx="3" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<text x="1366" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e" font-weight="normal" text-anchor="start">code only</text>
+<rect x="40" y="112" width="222" height="150" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="56" y="142" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">Shop files</text>
+<text x="56" y="168" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">xlsx · csv · sqlite</text>
+<text x="56" y="191" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">the shop&#x27;s README.md</text>
+<rect x="300" y="112" width="222" height="150" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="316" y="142" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">Read files</text>
+<text x="316" y="168" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">find the header row</text>
+<text x="316" y="191" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">drop total, note rows</text>
+<text x="316" y="214" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">merge sheets of a ledger</text>
+<rect x="560" y="112" width="222" height="150" rx="8" fill="#0d1117" stroke="#9ecbff" stroke-width="2"/>
+<text x="576" y="142" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">Map columns</text>
+<rect x="728" y="124" width="40" height="20" rx="4" fill="#1f2d3d" stroke="#9ecbff" stroke-width="1"/>
+<text x="748" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#9ecbff" font-weight="600" text-anchor="middle">LLM</text>
+<text x="576" y="168" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">rules and README first,</text>
+<text x="576" y="191" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">Qwen3.5-9B names the</text>
+<text x="576" y="214" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">columns left over</text>
+<rect x="820" y="112" width="222" height="150" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="836" y="142" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">Normalise</text>
+<text x="836" y="168" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">money, dates, units</text>
+<text x="836" y="191" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">order status</text>
+<text x="836" y="214" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">fill groups, drop dupes</text>
+<rect x="1080" y="112" width="222" height="150" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="1096" y="142" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">DuckDB</text>
+<text x="1096" y="168" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">one DB per shop</text>
+<text x="1096" y="191" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">canonical views</text>
+<text x="1096" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c9d1d9" font-weight="normal" text-anchor="start">v_don  v_dong_ban</text>
+<text x="1096" y="237" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c9d1d9" font-weight="normal" text-anchor="start">v_ton  v_no</text>
+<rect x="1340" y="112" width="222" height="150" rx="8" fill="#0d1117" stroke="#9ecbff" stroke-width="2"/>
+<text x="1356" y="142" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">Self-repair</text>
+<rect x="1508" y="124" width="40" height="20" rx="4" fill="#1f2d3d" stroke="#9ecbff" stroke-width="1"/>
+<text x="1528" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#9ecbff" font-weight="600" text-anchor="middle">LLM</text>
+<text x="1356" y="168" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">checks flag odd tables,</text>
+<text x="1356" y="191" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">LLM proposes a re-read,</text>
+<text x="1356" y="214" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">kept if fewer flags</text>
+<path d="M266,187.0 L294,187.0" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M526,187.0 L554,187.0" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M786,187.0 L814,187.0" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M1046,187.0 L1074,187.0" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M1306,187.0 L1334,187.0" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M1451.0,112 L1451.0,90 L411.0,90" fill="none" stroke="#8b949e" stroke-width="1.8" stroke-dasharray="6 5"/>
+<path d="M411.0,90 L411.0,106" fill="none" stroke="#8b949e" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<text x="931.0" y="82" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="middle">rebuild with the proposed reading</text>
+<path d="M1191.0,262 L1191.0,316" fill="none" stroke="#8b949e" stroke-width="1.8"/>
+<path d="M411.0,316 L1480,316" fill="none" stroke="#8b949e" stroke-width="1.8"/>
+<path d="M411.0,316 L411.0,398" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="801.0" y="308" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="middle">names in the shop&#x27;s DB</text>
+<rect x="20" y="342" width="1310" height="262" rx="10" fill="#161b22"/>
+<text x="40" y="374" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#e6edf3" font-weight="600" text-anchor="start">B · Clean the questions, 32 in parallel</text>
+<rect x="40" y="404" width="222" height="170" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="56" y="434" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">Questions</text>
+<text x="56" y="460" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c9d1d9" font-weight="normal" text-anchor="start">questions.jsonl</text>
+<text x="56" y="483" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">one line per question,</text>
+<text x="56" y="506" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">with its as_of_date</text>
+<rect x="300" y="404" width="222" height="170" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="316" y="434" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">Mask names</text>
+<text x="316" y="460" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">product and customer</text>
+<text x="316" y="483" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">names found in the DB</text>
+<text x="316" y="506" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">become &lt;ENT_k&gt; tags</text>
+<rect x="560" y="404" width="222" height="170" rx="8" fill="#0d1117" stroke="#9ecbff" stroke-width="2"/>
+<text x="576" y="434" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">Fix the text</text>
+<rect x="728" y="416" width="40" height="20" rx="4" fill="#1f2d3d" stroke="#9ecbff" stroke-width="1"/>
+<text x="748" y="430" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#9ecbff" font-weight="600" text-anchor="middle">LLM</text>
+<text x="576" y="460" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">Qwen3.5-4B + LoRA:</text>
+<text x="576" y="483" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">typos, abbreviations,</text>
+<text x="576" y="506" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">missing accents, dialect</text>
+<rect x="820" y="404" width="222" height="170" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="836" y="434" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">Check</text>
+<text x="836" y="460" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">numbers, years, months</text>
+<text x="836" y="483" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">and tags all kept?</text>
+<text x="836" y="506" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">if not: keep the original</text>
+<rect x="1080" y="404" width="222" height="170" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="1096" y="434" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">Unmask</text>
+<text x="1096" y="460" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">tags back to names</text>
+<text x="1096" y="483" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">→ cleaned questions</text>
+<path d="M266,489.0 L294,489.0" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M526,489.0 L554,489.0" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M786,489.0 L814,489.0" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M1046,489.0 L1074,489.0" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="20" y="656" width="1560" height="480" rx="10" fill="#161b22"/>
+<text x="40" y="688" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#e6edf3" font-weight="600" text-anchor="start">C · Answer</text>
+<text x="300" y="688" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e" font-weight="normal" text-anchor="start">one question at a time, 32 in parallel, Qwen3.5-9B</text>
+<rect x="40" y="809.5" width="240" height="210" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="56" y="839.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">Context</text>
+<text x="56" y="865.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">the question</text>
+<text x="56" y="888.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">the shop&#x27;s columns</text>
+<text x="56" y="911.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">and README</text>
+<text x="56" y="934.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">nearby rulebook lines</text>
+<text x="56" y="957.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">nearest worked</text>
+<text x="56" y="980.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">examples</text>
+<rect x="360" y="718" width="260" height="150" rx="8" fill="#0d1117" stroke="#9ecbff" stroke-width="2"/>
+<text x="376" y="748" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">JSON plan</text>
+<rect x="566" y="730" width="40" height="20" rx="4" fill="#1f2d3d" stroke="#9ecbff" stroke-width="1"/>
+<text x="586" y="744" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#9ecbff" font-weight="600" text-anchor="middle">LLM</text>
+<text x="376" y="774" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">LLM picks the table,</text>
+<text x="376" y="797" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">operation, period,</text>
+<text x="376" y="820" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">filters, grouping</text>
+<rect x="360" y="961" width="260" height="150" rx="8" fill="#0d1117" stroke="#9ecbff" stroke-width="2"/>
+<text x="376" y="991" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">SQL</text>
+<rect x="566" y="973" width="40" height="20" rx="4" fill="#1f2d3d" stroke="#9ecbff" stroke-width="1"/>
+<text x="586" y="987" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#9ecbff" font-weight="600" text-anchor="middle">LLM</text>
+<text x="376" y="1017" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">LLM writes one</text>
+<text x="376" y="1040" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">DuckDB query over</text>
+<text x="376" y="1063" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">the v_* views</text>
+<path d="M280,914.5 L320,914.5" fill="none" stroke="#8b949e" stroke-width="1.8"/>
+<path d="M320,793.0 L320,1036.0" fill="none" stroke="#8b949e" stroke-width="1.8"/>
+<path d="M320,793.0 L354,793.0" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M320,1036.0 L354,1036.0" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="490.0" y="898" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="middle">each tier: up to 3 runs at</text>
+<text x="490.0" y="917" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="middle">temperature 0 · 0.5 · 0.9,</text>
+<text x="490.0" y="936" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="middle">vLLM seed 2026</text>
+<rect x="730" y="718" width="270" height="393" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="746" y="748" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">Run</text>
+<text x="746" y="774" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">Python computes the plan,</text>
+<text x="746" y="797" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">DuckDB runs the SQL,</text>
+<text x="746" y="820" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">on the shop&#x27;s DB</text>
+<text x="746" y="876" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#e6edf3" font-weight="600" text-anchor="start">On an error</text>
+<text x="746" y="901" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">the error goes back to the</text>
+<text x="746" y="924" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">LLM for one rewrite</text>
+<text x="746" y="980" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#e6edf3" font-weight="600" text-anchor="start">Agreement</text>
+<text x="746" y="1005" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">a tier&#x27;s answer is accepted</text>
+<text x="746" y="1028" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">when 2 of its runs give</text>
+<text x="746" y="1051" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">the same result</text>
+<path d="M624,773 L724,773" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="675.0" y="765" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="middle">plan</text>
+<path d="M726,818 L626,818" fill="none" stroke="#8b949e" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<text x="675.0" y="840" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="middle">rewrite once</text>
+<path d="M624,1016 L724,1016" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="675.0" y="1008" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="middle">SQL</text>
+<path d="M726,1061 L626,1061" fill="none" stroke="#8b949e" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<text x="675.0" y="1083" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="middle">rewrite once</text>
+<rect x="1070" y="764.5" width="290" height="300" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="1086" y="794.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">Combine</text>
+<text x="1086" y="820.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c9d1d9" font-weight="normal" text-anchor="start">hybrid.both</text>
+<text x="1086" y="843.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">same value → submit</text>
+<text x="1086" y="866.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">differ → familiar form: JSON,</text>
+<text x="1102" y="889.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">unfamiliar form: SQL</text>
+<text x="1086" y="912.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">one tier answers → use it</text>
+<text x="1086" y="935.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">both: not recorded</text>
+<text x="1102" y="958.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">→ unanswerable</text>
+<text x="1086" y="981.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">otherwise → abstain</text>
+<path d="M1004,773 L1030,773" fill="none" stroke="#8b949e" stroke-width="1.8"/>
+<path d="M1030,773 L1030,784.5 L1064,784.5" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="1038" y="765" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start">JSON</text>
+<path d="M1004,1016 L1030,1016" fill="none" stroke="#8b949e" stroke-width="1.8"/>
+<path d="M1030,1016 L1030,1044.5 L1064,1044.5" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="1038" y="1008" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start">SQL</text>
+<rect x="1395" y="839.5" width="175" height="150" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="1411" y="869.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start">Output</text>
+<text x="1411" y="895.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c9d1d9" font-weight="normal" text-anchor="start">submission.jsonl</text>
+<text x="1411" y="918.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">one line per</text>
+<text x="1411" y="941.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#c9d1d9" font-weight="normal" text-anchor="start">question, in order</text>
+<path d="M1364,914.5 L1389,914.5" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M1480,316 L1480,638 L950,638" fill="none" stroke="#8b949e" stroke-width="1.8"/>
+<path d="M950,638 L950,712" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="1470" y="631" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="end">the shop&#x27;s DB</text>
+<path d="M1191.0,574 L1191.0,622 L250,622" fill="none" stroke="#8b949e" stroke-width="1.8"/>
+<path d="M250,622 L250,803.5" fill="none" stroke="#8b949e" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="260" y="615" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="start">cleaned questions</text>
+</svg>

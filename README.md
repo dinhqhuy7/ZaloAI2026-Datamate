@@ -60,6 +60,8 @@ flowchart LR
     H --> O["submission.jsonl"]
 ```
 
+A detailed diagram of every step: [docs/pipeline.svg](docs/pipeline.svg).
+
 The three stages run one after the other on the same GPUs: `docker/run.sh` starts the 9B server, builds the databases, stops it, starts the 4B server to clean the questions,
 stops that, and restarts the 9B server to answer.
 
