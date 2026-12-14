@@ -46,35 +46,18 @@ or `abstain` (no answer given). A correct answer scores +1, a wrong one −1, `a
 
 ## Pipeline
 ```mermaid
-flowchart TD
-    IN[("Question set<br/>questions.jsonl, rulebook.md, calendar.csv,<br/>one folder of ledgers per shop")]
+flowchart LR
+    L[("Shop ledgers")] --> B["Build database"] --> DB[("DuckDB")]
+    Q[("Questions")] --> C["Clean questions"]
 
-    subgraph S1["1. Build the databases - Qwen3.5-9B - datamate/loader"]
-        L["read CSV / XLSX / SQLite<br/>find headers, drop total and note rows<br/>parse money, dates, status, units<br/>map columns to canonical names<br/>fill order groups, drop duplicates"]
+    subgraph A["Answer"]
+        J["JSON plan"] --> H["Combine"]
+        S["SQL"] --> H
     end
-    IN --> L
-    L --> DB[("One DuckDB per shop<br/>canonical tables + meta tables")]
 
-    subgraph S2["2. Clean the questions - Qwen3.5-4B - query/normalize_all.py"]
-        N["mask names as ENT_k tags taken from the DB<br/>4B fixes typos, abbreviations, dialect<br/>guardrail checks, unmask"]
-    end
-    IN -- questions --> N
-    DB -- names --> N
-    N --> Q["Cleaned questions<br/>(the original text is kept when a check fails)"]
-
-    subgraph S3["3. Answer - Qwen3.5-9B - datamate/query"]
-        J["JSON plan tier<br/>compose.py, plan.py"]
-        S["SQL tier<br/>sql_tier.py"]
-        H["hybrid.both<br/>agree: accept, differ: pick by question form,<br/>one tier only: use it"]
-        J --> H
-        S --> H
-    end
-    Q --> J
-    Q --> S
-    DB --> J
-    DB --> S
-
-    H --> OUT["submission.jsonl + logs/logs.jsonl<br/>number, percent, date, string, list, table,<br/>boolean, unanswerable or abstain"]
+    DB --> A
+    C --> A
+    H --> O["submission.jsonl"]
 ```
 
 The three stages run one after the other on the same GPUs: `docker/run.sh` starts the 9B server, builds the databases, stops it, starts the 4B server to clean the questions,
