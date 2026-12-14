@@ -63,7 +63,7 @@ Exact model revisions are in [docker/README.md](docker/README.md).
 | [finetune/](finetune/) | The synthetic-data generator and the fine-tuning code for the two models |
 | [tests/](tests/) | Unit tests, no GPU or model needed |
 | [docs/](docs/) | The detailed pipeline diagram |
-| [research/](research/) | Analyses of the training data and the rulebook, written before the system was built |
+| [research/](research/) | Research notes: data and rulebook analyses, experiments, and a test bench for unseen shops |
 
 ## Quick start
 **Run the tests** (Python 3.11):
